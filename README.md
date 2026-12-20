@@ -6,3 +6,4 @@ Bilgisayar mühendisliği derslerimde ve kendi çalışmalarım sırasında yeni
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | Pointerlar | [pointerler/pointer.md](pointerler/pointer.md) |
